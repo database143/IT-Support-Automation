@@ -31,3 +31,4 @@ def check_system_stats():
 
 if __name__ == "__main__":
     check_system_stats()
+    input("\nPress Enter to exit...")
